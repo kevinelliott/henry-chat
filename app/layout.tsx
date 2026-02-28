@@ -1,6 +1,15 @@
 import type { Metadata } from 'next'
 import './globals.css'
-export const metadata: Metadata = { title: 'henry-chat — Live Chat for Websites', description: 'Embed live chat on any website. $9/mo vs Intercom $74/mo.' }
+
+export const metadata: Metadata = {
+  title: 'Henry Chat — Live Chat for Your Website',
+  description: 'Add live chat to your site in 60 seconds. The affordable Intercom alternative.',
+}
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  return <html lang="en"><body style={{backgroundColor:'#0d1117',color:'#e6edf3',minHeight:'100vh'}}>{children}</body></html>
+  return (
+    <html lang="en">
+      <body className="antialiased">{children}</body>
+    </html>
+  )
 }
